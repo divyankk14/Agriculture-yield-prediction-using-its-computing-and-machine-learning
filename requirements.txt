@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+joblib
+requests
+streamlit
+streamlit-autorefresh
+openpyxl
+numpy
